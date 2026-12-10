@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 Unreleased section should follow [Release Toolkit](https://github.com/newrelic/release-toolkit#render-markdown-and-update-markdown)
 ## Unreleased
 
+## v1.16.4 - 2026-12-10
+
+### ⛓️ Dependencies
+- Updated golang patch version to v1.27.5
+
 ## v1.16.3 - 2026-11-20
 
 ### ⛓️ Dependencies
